@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.1",
+  "user": {
+    "name": "",
+    "school": "",
+    "major": "",
+    "degree": "",
+    "grade": "",
+    "interests": [],
+    "certs": [],
+    "city": "",
+    "self_eval": "",
+    "updated_at": ""
+  },
+  "profile": {
+    "updated_at": "",
+    "basic": "",
+    "professional_skills": [],
+    "practice": [],
+    "general_skills": [],
+    "strengths": [],
+    "weaknesses": [],
+    "direction_recommendations": []
+  },
+  "target_roles": [],
+  "job_matches": [],
+  "assessments": [],
+  "growth_plans": [],
+  "question_banks": [],
+  "interviews": [],
+  "resume_reviews": [],
+  "stage_reports": []
+}
